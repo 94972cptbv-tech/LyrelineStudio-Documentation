@@ -3,6 +3,20 @@
 Lyreline Studio can create three customer-controlled output types from the
 current publication document.
 
+## Publishing Information (Studio 1.5.3)
+
+Open **Publishing Information** to manage reusable publication metadata. For a
+standalone Studio project, Version remains editable and may be cleared.
+
+For a project linked to canonical Lyreline content, Version is read-only and
+managed by the Lyreline source. Update the version in Lyreline and choose
+**Update Existing** on handoff. Other publishing settings remain editable.
+
+If a saved publication version is out of sync, follow the recovery instructions
+in [Using with Lyreline](using-with-lyreline.md#recovering-a-previously-affected-project).
+Review and regenerate affected documents; existing exported files are not
+modified automatically.
+
 ## HTML
 
 HTML publication creates a browsable document with sections, figures, and
