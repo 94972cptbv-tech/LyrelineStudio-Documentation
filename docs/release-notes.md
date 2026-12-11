@@ -1,5 +1,22 @@
 # Release Notes
 
+## Lyreline Studio 1.5.3
+
+**More consistent publishing when continuing Lyreline-authored projects.**
+
+- Synchronizes publication versions with the canonical Lyreline source after
+  Update Existing, including PDF and HTML publication.
+- Protects source-controlled versions in linked projects while preserving
+  editable versions in standalone Studio projects.
+- Preserves customized publication settings and existing narration and
+  presentation work.
+- Offers an explicit recovery path for projects with stale publication metadata,
+  even when the Lyreline source has not changed.
+- Avoids unnecessary updates when handing off an already synchronized project.
+
+See [Using with Lyreline](using-with-lyreline.md) and
+[Publishing](publishing.md) for version ownership and recovery guidance.
+
 ## Lyreline Studio 1.5
 
 **OpenAI narration gets a major upgrade.**
