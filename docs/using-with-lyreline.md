@@ -60,6 +60,33 @@ For an existing section, Studio preserves its narration draft and generated
 audio while presenting the updated Lyreline source for review. This prevents a
 source edit from silently overwriting publication work.
 
+### Publication metadata and document versions (Studio 1.5.3)
+
+The canonical Lyreline procedure owns its document version. In a linked Studio
+project, **Publishing Information** displays that version with a lock and a
+source-ownership explanation. Change the document version in Lyreline and hand
+the procedure back to Studio, then choose **Update Existing**.
+
+Title, summary, author, organization, audience, and system/application follow
+the incoming source when they still match the previously imported values.
+Studio preserves differing customized values and can flag source differences
+for review. Subtitle, publication status, review date, keywords, publication
+template, narration, and editorial work remain Studio-owned.
+
+#### Recovering a previously affected project
+
+If Publishing Information shows a saved publication version that differs from
+the canonical version, back up the project before updating. Hand off the
+original Lyreline procedure again, even if you have made no further changes,
+and choose **Update Existing**. Review the resulting publication information,
+complete any required review, and regenerate affected PDF and HTML outputs.
+Existing exported files are not automatically rewritten.
+
+Saving unrelated publishing information does not silently repair an existing
+version discrepancy. If the source and stored metadata are already synchronized
+and there are no authored changes, an unchanged handoff does not offer Update
+Existing; choose **Open Existing** to return to your work.
+
 ### Review narration changes without losing Studio work
 
 When a Lyreline source change may affect spoken narration, use **Review
